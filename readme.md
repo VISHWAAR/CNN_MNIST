@@ -69,12 +69,6 @@ pip install numpy matplotlib datasets
 
 ---
 
-## Why I built this
-
-Completing Andrew Ng's CNN course on DeepLearning.AI made me want to verify whether I actually understood the mechanics or just followed along. This notebook is that verification. If you're learning CNNs and want to see the internals without framework magic, this might be useful to read through.
-
----
-
 ## What's next
 
 - Vectorize the conv layer using `im2col`  
